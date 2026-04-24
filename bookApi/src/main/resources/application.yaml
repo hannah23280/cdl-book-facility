@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: bookApi
+
+  datasource:
+      url: jdbc:h2:mem:testdb
+      driverClassName: org.h2.Driver
+      username: sa
+      password:
